@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+
+        .sidebar {
+
+            width: 5vw;
+            height: 100vh;
+            /* border: 2px solid black; */
+            position: absolute;
+            top: 0px;
+            cursor: pointer;
+
+
+
+
+        }
+
+        ul {
+            /* list-style:none; */
+            position: fixed;
+            height: 100%;
+            list-style: none;
+            margin: 0;
+
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+
+
+
+
+
+        }
+
+        .list {
+            padding: 15px;
+            border-radius: 10px;
+
+        }
+
+        .list:hover {
+            background-color: rgba(128, 128, 128, 0.148)
+        }
+
+        .list img {
+            height: 30px;
+            width: 30px;
+            box-sizing: border-box;
+
+
+        }
+
+        .insta {
+            margin-bottom: 20px;
+        }
+
+        .more {
+            margin-top: 20px;
+        }
+
+        .circle {
+            height: 100px;
+            width: 50vw;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            /* border: 2px solid black; */
+            position: relative;
+            top: 30px;
+            left: 100px;
+            cursor: pointer;
+        }
+        .cir {
+            height: 20px;
+            width: 50vw;
+            display: flex;
+            justify-content:space-around;
+            align-items: center;
+            /* border: 2px solid black; */
+            position: relative;
+            top: 30px;
+            left: 100px;
+            cursor: pointer;
+            font-weight:lighter;
+            font-size: small;
+            color: rgb(30, 30, 30);
+        }
+        
+        .sa{
+            position: relative;
+            left: 10px;
+        }
+        .cod{
+            position: relative;
+            right: 8px;
+        }
+        .zuck{
+            position: relative;
+            right: 22px;
+        }
+        .bill{
+            position: relative;
+            right: 10px;
+        }
+
+        
+
+        .c {
+            height: 90px;
+            width: 90px;
+            background-color: rgb(255, 255, 255);
+            border-radius: 84px;
+            overflow: hidden;
+            position: relative;
+
+
+
+        }
+
+        .c img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .ring {
+            position: absolute;
+            top: 0;
+            left: 0;
+            /* height: 130px;
+            width: 130px; */
+            object-fit:cover;
+            
+        }
+
+        .box {
+            height: 100vh;
+            width: 37vw;
+            /* border: 2px solid black; */
+            position: relative;
+            top: 35px;
+            left: 200px;
+            margin: 20px;
+        }
+
+        .head1 {
+            box-sizing: border-box;
+            width: 37vw;
+            height: 10vh;
+            /* border: 2px solid red; */
+            display: grid;
+            grid-template-columns: 50px auto 50px 50px;
+            grid-template-rows: 30px auto;
+            justify-items: center;
+            align-items: center;
+
+        }
+
+        .icon1 {
+            height: 44px;
+            width: 44px;
+            border-radius: 30px;
+            background-color: aquamarine;
+            grid-row: 1/3;
+            grid-column: 1/2;
+            overflow: hidden;
+        }
+
+        .icon1 img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+
+        }
+
+        .head2 {
+            height: 30px;
+            width: 50px;
+            font-size: 20px;
+            /* border: 2px solid red; */
+            box-sizing: border-box;
+            grid-row: 1/2;
+            grid-column: 2/4;
+            /* align-self: center; */
+
+        }
+
+        .day {
+            height: 10px;
+            width: 10px;
+            font-size: large;
+            color: gray;
+            grid-column: 2/4;
+            grid-row: 1/2;
+
+            top: 3px;
+            position: relative;
+            left: 40px;
+
+        }
+
+        .text {
+
+            display: flex;
+            height: auto;
+            width: 100px;
+            /* border: 2px solid red; */
+            justify-content: flex-start;
+            align-items: flex-start;
+            position: relative;
+            right: 100px;
+            top: 5px;
+        }
+
+        .tick {
+            height: 18px;
+            width: 18px;
+            position: relative;
+            bottom: 20px;
+            left: 55px;
+
+        }
+
+        .dot {
+            grid-column: 2/4;
+            grid-row: 1/2;
+            font-size: 50px;
+            height: 2px;
+            width: 2px;
+            position: absolute;
+            box-sizing: border-box;
+            bottom: 57px;
+            left: 75px;
+            color: rgba(128, 128, 128, 0.726);
+
+        }
+
+        .follow {
+            grid-row: 1/3;
+            grid-column: 3/4;
+            padding: 8px 16px;
+            background-color: rgba(128, 128, 128, 0.119);
+            border-radius: 10px;
+            justify-self: end;
+
+        }
+
+        .follow:hover {
+            cursor: pointer;
+            background-color: rgba(128, 128, 128, 0.192);
+        }
+
+        .three_dot {
+            grid-row: 1/3;
+            grid-column: 4/5;
+            cursor: pointer;
+        }
+
+        .three_dot img {
+            height: 25px;
+            width: 30px;
+            color: rgba(128, 128, 128, 0.263);
+        }
+
+        .image {
+            position: relative;
+
+            /* border: 2px solid red; */
+
+            width: 37vw;
+            height: 80vh;
+            box-sizing: border-box;
+        }
+
+
+        .like {
+            display: flex;
+            position: relative;
+            /* border: 2px solid red; */
+            height: 10vh;
+            width: 37vw;
+            box-sizing: border-box;
+            cursor: pointer;
+
+
+
+
+
+        }
+
+        .like img {
+            margin-top: 10px;
+            height: 30px;
+            width: 30px;
+            margin-right: 30px;
+        }
+
+
+        .image img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .heart {
+            display: none;
+        }
+
+        .icon {
+            width: 45px;
+            cursor: pointer;
+        }
+
+        .heart:checked+.icon {
+            filter: brightness(0) saturate(100%) invert(15%) sepia(100%) saturate(7000%) hue-rotate(350deg);
+        }
+
+        .mess {
+            display: flex;
+            width: 200px;
+            height: 50px;
+            background-color: rgba(255, 255, 255, 0.998);
+            border-radius: 100px;
+            justify-content: flex-start;
+            align-items: center;
+            position: fixed;
+            bottom: 50px;
+            right: 50px;
+            box-shadow: 0px 0px 14px 0px #cbcbcb;
+            cursor: pointer;
+
+        }
+        .mess:hover{
+           background-color: rgba(188, 188, 188, 0.39);
+        }
+
+        .mess img {
+            margin-left: 20px;
+            height: 30px;
+            width: 30px;
+            margin-right: 20px;
+        }
+
+        .suggest {
+            position: absolute;
+            height: 80vh;
+            width: 30vw;
+            /* border: 2px solid red; */
+            left: 800px;
+            bottom: 120px;
+            z-index: -1;
+           
+
+        }
+
+        .suggest img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            box-sizing: border-box;
+             cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="circle">
+        <div class="c"><img src="virat.png"><img class="ring" src="story_ring_v3.png"></div>
+        <div class="c"><img src="sachin.png"><img class="ring" src="story_ring_v3.png"></div>
+        <div class="c"><img src="coding_ninja.jpg"><img class="ring" src="story_ring_v3.png"></div>
+        <div class="c"><img src="zuck.jpg"><img class="ring" src="story_ring_v3.png"></div>
+        <div class="c"><img src="bill.jpg"><img class="ring" src="story_ring_v3.png"></div>
+
+    </div>
+    <div class="cir">
+        <div class="vi">virat</div>
+        <div class="sa">sachin</div>
+        <div class="cod">coding_ninja</div>
+        <div class="zuck">zuck</div>
+        <div class="bill">bill</div>
+
+    </div>
+
+
+    <div class="sidebar">
+        <ul>
+
+
+            <li class="insta list"><img src="insta_icon.png"></li>
+
+            <li class="home list"><img src="Home.png"></li>
+
+            <li class="reels  list"><img src="Reels.png"></li>
+
+            <li class="Messages list"><img src="Share.png"></li>
+
+            <li class="Search list"><img src="Search.png"></li>
+
+            <li class="Notification list"><img src="Like.png"></li>
+
+            <li class="Create list"><img src="Add.png"></li>
+
+            <li class="Profile list"><img src="User.png"></li>
+
+            <li class="more list"></li>
+
+            <li class="Profile list"></li>
+
+
+
+        </ul>
+    </div>
+
+    <footer>
+        <li class="More"></li>
+        <li class="Also from meta"></li>
+    </footer>
+
+    <div class="box">
+        <header class="head1">
+            <div class="icon1"><img
+                    src="https://th.bing.com/th/id/R.6f442ee6df5cf3ccf2a1eee96064f987?rik=Pas5705URUKaAQ&riu=http%3a%2f%2fgetwallpapers.com%2fwallpaper%2ffull%2ff%2f6%2f6%2f1199690-4k-ultra-hd-nature-wallpaper-3840x2160-for-android-50.jpg&ehk=XnBoqrBdnfvdRVc5VoOt0tZzzhiXJ%2f9hxZq%2bZpBmq0o%3d&risl=&pid=ImgRaw&r=0">
+            </div>
+            <div class="text">
+                <div class="head2">forbes<div class="dot">.</div><img class="tick" src="Blue seal and white check.png">
+                </div>
+                <div class="day">3d</div>
+            </div>
+            <div class="follow">Follow</div>
+            <div class="three_dot"><img src="Three-dot menu.png"></div>
+        </header>
+
+        <div class="image"><img
+                src="https://th.bing.com/th/id/R.6f442ee6df5cf3ccf2a1eee96064f987?rik=Pas5705URUKaAQ&riu=http%3a%2f%2fgetwallpapers.com%2fwallpaper%2ffull%2ff%2f6%2f6%2f1199690-4k-ultra-hd-nature-wallpaper-3840x2160-for-android-50.jpg&ehk=XnBoqrBdnfvdRVc5VoOt0tZzzhiXJ%2f9hxZq%2bZpBmq0o%3d&risl=&pid=ImgRaw&r=0">
+        </div>
+
+
+        <div class="like">
+            <label>
+                <input type="checkbox" class="heart">
+                <img src="heart_icon.png" class="icon"></label>
+            <img src="Comment.png">
+            <img src="Share.png">
+            <img src="Circular Refresh Arrows.png">
+
+        </div>
+
+    </div>
+
+
+
+
+    <div class="box">
+        <header class="head1">
+            <div class="icon1"><img src="virat.png"></div>
+            <div class="text">
+                <div class="head2">Virat<div class="dot">.</div><img class="tick" src="Blue seal and white check.png">
+                </div>
+                <div class="day">9d</div>
+            </div>
+            <div class="follow">Follow</div>
+            <div class="three_dot"><img src="Three-dot menu.png"></div>
+        </header>
+
+        <div class="image"><img src="https://i.pinimg.com/originals/d8/c9/39/d8c939d5d46c7b19a40b1d1cb77e86ef.jpg">
+        </div>
+
+
+        <div class="like">
+            <label>
+                <input type="checkbox" class="heart">
+                <img src="heart_icon.png" class="icon"></label>
+            <img src="Comment.png">
+            <img src="Share.png">
+            <img src="Circular Refresh Arrows.png">
+
+        </div>
+    </div>
+    <div class="box">
+        <header class="head1">
+            <div class="icon1"><img
+                    src="https://observer.com/wp-content/uploads/sites/2/2026/02/GettyImages-2246918785.jpg?resize=635">
+            </div>
+            <div class="text">
+                <div class="head2">Wang<div class="dot">.</div><img class="tick" src="Blue seal and white check.png">
+                </div>
+                <div class="day">4w</div>
+            </div>
+            <div class="follow">Follow</div>
+            <div class="three_dot"><img src="Three-dot menu.png"></div>
+        </header>
+
+        <div class="image"><img
+                src="https://hermes.media.static.aol.com/media/2026/08/19/e6f25c14-03bc-3dc8-b18f-588e47aac0b6/cb42e3d3-c8cd-4806-9772-e32493434a9e.jpeg">
+        </div>
+
+
+        <div class="like">
+            <label>
+                <input type="checkbox" class="heart">
+                <img src="heart_icon.png" class="icon"></label>
+            <img src="Comment.png">
+            <img src="Share.png">
+            <img src="Circular Refresh Arrows.png">
+
+        </div>
+    </div>
+    <div class="box">
+        <header class="head1">
+            <div class="icon1"><img src="sachin.png"></div>
+            <div class="text">
+                <div class="head2">Cric<div class="dot">.</div><img class="tick" src="Blue seal and white check.png">
+                </div>
+                <div class="day">3d</div>
+            </div>
+            <div class="follow">Follow</div>
+            <div class="three_dot"><img src="Three-dot menu.png"></div>
+        </header>
+
+        <div class="image"><img src="https://wallpaperbat.com/img/825807-sachin-tendulkar-wallpaper.jpg"></div>
+
+
+        <div class="like">
+            <label>
+                <input type="checkbox" class="heart">
+                <img src="heart_icon.png" class="icon"></label>
+            <img src="Comment.png">
+            <img src="Share.png">
+            <img src="Circular Refresh Arrows.png">
+
+        </div>
+    </div>
+    <div class="box">
+        <header class="head1">
+            <div class="icon1"><img src="https://japantransit.com/images/places/mount-fuji-800.webp"></div>
+            <div class="text">
+                <div class="head2">Fuji<div class="dot">.</div><img class="tick" src="Blue seal and white check.png">
+                </div>
+                <div class="day">6hr</div>
+            </div>
+            <div class="follow">Follow</div>
+            <div class="three_dot"><img src="Three-dot menu.png"></div>
+        </header>
+
+        <div class="image"><img src="https://vistapointe.net/images/mount-fuji-9.jpg"></div>
+
+
+        <div class="like">
+            <label>
+                <input type="checkbox" class="heart">
+                <img src="heart_icon.png" class="icon"></label>
+            <img src="Comment.png">
+            <img src="Share.png">
+            <img src="Circular Refresh Arrows.png">
+
+        </div>
+    </div>
+    <div class="box">
+        <header class="head1">
+            <div class="icon1"><img
+                    src="https://www.cityam.com/wp-content/uploads/2024/06/gettyimages-2156817066-612x612-1.jpg?resize=720">
+            </div>
+            <div class="text">
+                <div class="head2">Rider<div class="dot">.</div><img class="tick" src="Blue seal and white check.png">
+                </div>
+                <div class="day">7w</div>
+            </div>
+            <div class="follow">Follow</div>
+            <div class="three_dot"><img src="Three-dot menu.png"></div>
+        </header>
+
+        <div class="image"><img src="https://i.pinimg.com/originals/19/d6/62/19d662dee78c4ffaf9f5703b14f0fd43.jpg">
+        </div>
+
+
+        <div class="like">
+            <label>
+                <input type="checkbox" class="heart">
+                <img src="heart_icon.png" class="icon"></label>
+            <img src="Comment.png">
+            <img src="Share.png">
+            <img src="Circular Refresh Arrows.png">
+
+        </div>
+    </div>
+
+    <div class="mess">
+        <img src="Share.png">
+        <p>Messages</p>
+
+
+    </div>
+
+    <div class="suggest">
+        <img src="suggestions-panel.png">
+    </div>
+
+
+</body>
+
+</html>
