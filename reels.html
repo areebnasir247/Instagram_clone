@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Reels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <ul>
+
+            <li class="insta list">
+                <img src="images/insta_icon.png" alt="Instagram">
+            </li>
+
+            <li class="home list">
+                <a href="index.html">
+                    <img src="images/Home.png" alt="Home">
+                </a>
+            </li>
+
+            <li class="reels list">
+                <a href="reels.html">
+                    <img src="images/Reels.png" alt="Reels">
+                </a>
+            </li>
+
+            <li class="Messages list">
+                <img src="images/Share.png" alt="Messages">
+            </li>
+
+            <li class="Search list">
+                <img src="images/Search.png" alt="Search">
+            </li>
+
+            <li class="Notification list">
+                <img src="images/Like.png" alt="Notifications">
+            </li>
+
+            <li class="Create list">
+                <img src="images/Add.png" alt="Create">
+            </li>
+
+            <li class="Profile list">
+                <img src="images/User.png" alt="Profile">
+            </li>
+
+            <li class="more list"></li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- REELS PAGE -->
+    <div id="reelsPage">
+
+
+        <!-- REEL 1 -->
+        <div class="reel">
+
+            <video autoplay muted loop playsinline>
+                <source src="naturereel.mp4" type="video/mp4">
+            </video>
+
+            <div class="reel-actions">
+
+                <div class="action reel-like-trigger">
+                    <img src="images/like.png" alt="Like">
+                    <span>348</span>
+                </div>
+
+                <div class="action reel-comment-trigger">
+                    <img src="images/comment.png" alt="Comment">
+                    <span>15</span>
+                </div>
+
+                <div class="action">
+                    <img src="images/Circular Refresh Arrows.png" alt="Repost">
+                    <span>4</span>
+                </div>
+
+                <div class="action">
+                    <img src="images/share.png" alt="Share">
+                </div>
+
+                <div class="action">
+                    <img src="images/save.png" alt="Save">
+                </div>
+
+                <div class="action">
+                    <img src="images/more.png" alt="More">
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- REEL 2 -->
+        <div class="reel">
+
+            <video autoplay muted loop playsinline>
+                <source src="SaveInta.com_AQMn5IWqj4nW_5PCSwuwtfeXWICWEc-p3sQrXLizMqPEAAL2cLuKbRSG5Gtb56kEkaUXV19xiZVINB5xl2-l1eX1Ql0oSWwoOGcey7E.mp4"
+                    type="video/mp4">
+            </video>
+
+            <div class="reel-actions">
+
+                <div class="action reel-like-trigger">
+                    <img src="images/like.png" alt="Like">
+                    <span>348</span>
+                </div>
+
+                <div class="action reel-comment-trigger">
+                    <img src="images/comment.png" alt="Comment">
+                    <span>15</span>
+                </div>
+
+                <div class="action">
+                    <img src="images/Circular Refresh Arrows.png" alt="Repost">
+                    <span>4</span>
+                </div>
+
+                <div class="action">
+                    <img src="images/share.png" alt="Share">
+                </div>
+
+                <div class="action">
+                    <img src="images/save.png" alt="Save">
+                </div>
+
+                <div class="action">
+                    <img src="images/more.png" alt="More">
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- REEL 3 -->
+        <div class="reel">
+
+            <video autoplay muted loop playsinline>
+                <source src="ship.mp4" type="video/mp4">
+            </video>
+
+            <div class="reel-actions">
+
+                <div class="action reel-like-trigger">
+                    <img src="images/like.png" alt="Like">
+                    <span>348</span>
+                </div>
+
+                <div class="action reel-comment-trigger">
+                    <img src="images/comment.png" alt="Comment">
+                    <span>15</span>
+                </div>
+
+                <div class="action">
+                    <img src="images/Circular Refresh Arrows.png" alt="Repost">
+                    <span>4</span>
+                </div>
+
+                <div class="action">
+                    <img src="images/share.png" alt="Share">
+                </div>
+
+                <div class="action">
+                    <img src="images/save.png" alt="Save">
+                </div>
+
+                <div class="action">
+                    <img src="images/more.png" alt="More">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ONE SHARED COMMENTS POPUP -->
+    <div class="comments-overlay" id="reelsCommentsOverlay">
+
+        <div class="comments-popup">
+
+            <button class="close-comments" id="closeReelsComments">
+                ×
+            </button>
+
+            <h3>Comments</h3>
+
+            <div class="comments-list" id="reelsCommentsList">
+            </div>
+
+            <form class="comment-input" id="reelsCommentForm">
+
+                <input
+                    type="text"
+                    id="reelsCommentText"
+                    placeholder="Add a comment..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit">Post</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

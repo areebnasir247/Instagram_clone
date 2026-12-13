@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: sans-serif;
+        }
+
+        .searchBar {
+            width: 45vw;
+            height: 40px;
+            border-radius: 40px;
+            position: relative;
+            left: 340px;
+            top: 25px;
+            display: flex;
+            align-items: center;
+            background-color: rgb(243, 245, 247);
+        }
+
+        input {
+            border: none;
+            outline: none;
+            width: 20vw;
+            height: 40px;
+            position: relative;
+            left: 15px;
+            font-size: medium;
+            font-family: sans-serif;
+            background-color: transparent;
+        }
+
+        #searchicon {
+            position: relative;
+            left: 10px;
+            width: 20px;
+            height: 35px;
+            width: 35px;
+        }
+
+        /* MAIN GRID */
+        .container1 {
+            width: 70vw;
+            height: 3800px;
+            margin: 100px auto 20px;
+
+            display: grid;
+
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            grid-template-rows: repeat(10, minmax(0, 1fr));
+
+            gap: 2px;
+            padding: 5px;
+             border-radius: 5px;
+            /* border: 2px solid black; */
+        }
+
+        /* GRID BOXES */
+        .boxer {
+             overflow: hidden;
+            min-width: 0;
+            min-height: 0;
+            /* border: 2px solid red; */
+            border-radius: 3px;
+            
+        }
+        .boxer img{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+        /* .iconic{
+            height: 30px;
+            width: 30x;
+        } */
+    </style>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <ul>
+            <li class="insta list">
+                <img src="images/insta_icon.png" alt="Instagram">
+            </li>
+
+            <li class="home list">
+                <a href="index.html">
+                    <img src="images/Home.png" alt="Home">
+                </a>
+            </li>
+
+            <li class="reels list">
+                <a href="reels.html">
+                    <img src="images/Reels.png" alt="Reels">
+                </a>
+            </li>
+
+            <li class="Messages list">
+                <img src="images/Share.png" alt="Messages">
+            </li>
+
+            <li class="Search list">
+                <img src="images/Search.png" alt="Search">
+            </li>
+
+            <li class="Notification list">
+                <img src="images/Like.png" alt="Notifications">
+            </li>
+
+            <li class="Create list">
+                <img src="images/Add.png" alt="Create">
+            </li>
+
+            <li class="Profile list">
+                <img src="images/User.png" alt="Profile">
+            </li>
+
+            <li class="more list"></li>
+        </ul>
+
+        <div class="searchBar">
+            <img src="images/graySearch.png" id="searchicon" alt="Search">
+
+            <form>
+                <input type="text" id="search1" placeholder="Search">
+            </form>
+        </div>
+
+    </div>
+
+    <!-- GRID CONTAINER -->
+    <div class="container1">
+        
+        <div class="boxer"> <img src="images/img1.png"></div>
+        <div class="boxer"><img src="images/img2.png"></div>
+        <div class="boxer"><img src="images/img3.png"></div>
+        <div class="boxer"><img src="images/img4.png"></div>
+        <div class="boxer"><img src="images/img5.png"></div>
+        <div class="boxer"><img src="images/img6.png"></div>
+        <div class="boxer"><img src="images/img7.png"></div>
+        <div class="boxer"><img src="images/img8.png"></div>
+        <div class="boxer"><img src="images/img9.png"></div>
+        <div class="boxer"><img src="images/img10.png"></div>
+        <div class="boxer"><img src="images/img11.png"></div>
+        <div class="boxer"><img src="images/img12.png"></div>
+        <div class="boxer"><img src="images/img13.png"></div>
+        <div class="boxer"><img src="images/img14.png"></div>
+        <div class="boxer"><img src="images/img15.png"></div>
+        <div class="boxer"><img src="images/img16.png"></div>
+        <div class="boxer"><img src="images/img17.png"></div>
+        <div class="boxer"><img src="images/img18.png"></div>
+        <div class="boxer"><img src="images/img19.png"></div>
+        <div class="boxer"><img src="images/img20.png"></div>
+        <div class="boxer"><img src="images/img21.png"></div>
+        <div class="boxer"><img src="images/img22.png"></div>
+        <div class="boxer"><img src="images/img23.png"></div>
+        <div class="boxer"><img src="images/img24.png"></div>
+        <div class="boxer"><img src="images/img25.png"></div>
+        <div class="boxer"><img src="images/img26.png"></div>
+        <div class="boxer"><img src="images/img27.png"></div>
+        <div class="boxer"><img src="images/img28.png"></div>
+        <div class="boxer"><img src="images/img29.png"></div>
+        <div class="boxer"><img src="images/img30.png"></div>
+      
+        
+    </div>
+
+</body>
+</html>
